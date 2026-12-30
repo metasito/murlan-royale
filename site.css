@@ -34,7 +34,7 @@ th, td { min-width: 10rem; text-align: left; vertical-align: top; padding: 0.5re
 footer { padding: 0 0 32px; font-size: 0.95rem; }
 footer p { margin: 0.4rem 0; }
 footer a { color: #FFFFFF; }
-@media (max-width: 480px) { .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } header > nav { gap: 0 13px; } }
+@media (max-width: 480px) { .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } header > nav { gap: 0 13px; } .lost .go { flex-direction: column; align-items: flex-start; } }
 @media (max-width: 360px) { header { gap: 14px; font-size: 0.88rem; } header > nav { gap: 0 9px; } }
 
 @font-face { font-family: "Passion One"; src: url("fonts/passion-one-900.woff2") format("woff2"); font-display: swap; }
