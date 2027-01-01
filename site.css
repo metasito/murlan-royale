@@ -57,7 +57,7 @@ footer a { color: #FFFFFF; }
 .line::after { z-index: -1; -webkit-text-stroke: 0; color: #9A9DB0; text-shadow: 0 0.0100em 0 #9A9DB0,0 0.0200em 0 #9A9DB0,0 0.0300em 0 #9A9DB0,0 0.0400em 0 #9A9DB0,0 0.0500em 0 #9A9DB0; }
 .gold::after { color: #B98600; text-shadow: 0 0.0100em 0 #B98600,0 0.0200em 0 #B98600,0 0.0300em 0 #B98600,0 0.0400em 0 #B98600,0 0.0500em 0 #B98600; }
 .tag { width: fit-content; margin: 1.6rem 0 0; padding: 0.42em 0.8em 0.46em; border-radius: 0.55em; font: clamp(1.15rem, 1rem + 0.9vw, 1.6rem)/1.15 "SpecialGothic_Title", system-ui, sans-serif; color: #0C0C10; background: linear-gradient(#FFFFFF, #EDE7DF); box-shadow: 0 0.14em 0 #A8A199, 0 0.8rem 1.4rem rgba(0,0,12,.3); transform: rotate(-4deg); transform-origin: 0 0; text-wrap: balance; }
-.ask { margin: 1.1rem 0 0; font: clamp(1.3rem, 1.1rem + 0.9vw, 1.75rem)/1.25 "SpecialGothic_Title", system-ui, sans-serif; color: #FFE27A; text-wrap: balance; }
+.ask { margin: 1.1rem 0 0; font: clamp(1.5rem, 1.1rem + 0.9vw, 1.75rem)/1.25 "SpecialGothic_Title", system-ui, sans-serif; color: #FFE27A; text-wrap: balance; }
 .keys { display: flex; flex-wrap: wrap; gap: 10px; margin: 1.6rem 0 0; padding: 0; list-style: none; }
 .keys li { margin: 0; padding: 0.6em 0.95em; border-radius: 14px; font: clamp(1.05rem, 1rem + 0.3vw, 1.2rem)/1.25 "SpecialGothic_Small", system-ui, sans-serif; background: linear-gradient(#24252B, #141519); box-shadow: inset 0 1px 0 #5A5B66, 0 4px 0 #060608; }
 .go { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin: 1.8rem 0 0; }
